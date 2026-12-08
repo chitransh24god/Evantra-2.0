@@ -1,0 +1,52 @@
+[
+  {
+    "id": "vahan",
+    "name": "VAHAN Dashboard",
+    "organization": "Ministry of Road Transport and Highways (MoRTH)",
+    "url": "https://vahan.parivahan.gov.in/",
+    "coverage": "Vehicle registrations by state, fuel type, category, and OEM",
+    "updateFrequency": "Monthly / Daily",
+    "lastUpdated": "2025-02-01",
+    "notes": "Primary official source for Indian vehicle registration data. Demonstration datasets in EV Mantra are structured to mirror VAHAN schemas."
+  },
+  {
+    "id": "bee",
+    "name": "EV Yatra / Public Charging Database",
+    "organization": "Bureau of Energy Efficiency (BEE)",
+    "url": "https://evyatra.beeindia.gov.in/",
+    "coverage": "Public EV charging stations across India",
+    "updateFrequency": "Periodic",
+    "lastUpdated": "2025-02-01",
+    "notes": "Official nodal agency for EV charging infrastructure in India."
+  },
+  {
+    "id": "mhi",
+    "name": "PM E-DRIVE / FAME India Portal",
+    "organization": "Ministry of Heavy Industries (MHI)",
+    "url": "https://heavyindustries.gov.in/",
+    "coverage": "Central EV demand incentives and OEM eligibility",
+    "updateFrequency": "Policy-driven",
+    "lastUpdated": "2025-02-01",
+    "notes": "Source for central subsidy and scheme guidelines."
+  },
+  {
+    "id": "cea",
+    "name": "Electricity Tariff & Grid Data",
+    "organization": "Central Electricity Authority (CEA)",
+    "url": "https://cea.nic.in/",
+    "coverage": "State-wise electricity tariffs and grid capacity",
+    "updateFrequency": "Annual",
+    "lastUpdated": "2025-02-01",
+    "notes": "Used for EV charging cost benchmarks."
+  },
+  {
+    "id": "niti",
+    "name": "E-Amrit Portal",
+    "organization": "NITI Aayog",
+    "url": "https://e-amrit.niti.gov.in/",
+    "coverage": "EV policies, awareness, and TCO methodology",
+    "updateFrequency": "Periodic",
+    "lastUpdated": "2025-02-01",
+    "notes": "Reference for India EV policy and consumer awareness."
+  }
+]

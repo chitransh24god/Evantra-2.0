@@ -1,0 +1,46 @@
+[
+  {
+    "id": "pm-edrive-2024",
+    "stateOrCentral": "Central (Government of India)",
+    "title": "PM E-DRIVE Scheme",
+    "summary": "PM Electric Drive Revolution in Innovative Vehicle Enhancement scheme supporting electric 2W, 3W, ambulances, trucks, and public charging infrastructure.",
+    "effectivePeriod": "Oct 2024 - Mar 2026",
+    "keyIncentives": [
+      "Demand incentives for e-2W and e-3W",
+      "Support for e-buses and public charging stations",
+      "e-Voucher mechanism linked to Aadhaar"
+    ],
+    "sourceUrl": "https://heavyindustries.gov.in/",
+    "lastUpdated": "2025-02-01",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "delhi-ev-policy",
+    "stateOrCentral": "Delhi",
+    "title": "Delhi Electric Vehicle Policy",
+    "summary": "Focuses on accelerating 2W, 3W, and fleet electrification with road tax and registration fee exemptions.",
+    "effectivePeriod": "2020 - Extended",
+    "keyIncentives": [
+      "Road tax exemption",
+      "Registration fee waiver",
+      "Charging infrastructure support"
+    ],
+    "sourceUrl": "https://ev.delhi.gov.in/",
+    "lastUpdated": "2025-02-01",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "maharashtra-ev-policy",
+    "stateOrCentral": "Maharashtra",
+    "title": "Maharashtra Electric Vehicle Policy",
+    "summary": "Aims to make Maharashtra a leading EV manufacturing and adoption hub with road tax exemptions.",
+    "effectivePeriod": "2021 - 2025",
+    "keyIncentives": [
+      "100% road tax and registration fee exemption",
+      "Manufacturing & charging station incentives"
+    ],
+    "sourceUrl": "https://maitri.mahaonline.gov.in/",
+    "lastUpdated": "2025-02-01",
+    "verificationStatus": "verified"
+  }
+]

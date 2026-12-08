@@ -1,0 +1,47 @@
+[
+  {
+    "id": "report-2w-overview",
+    "title": "Indian Electric Two-Wheeler Market Overview",
+    "publicationDate": "2025-02-01",
+    "category": "EV Adoption Research",
+    "summary": "Demonstration research report examining two-wheeler electrification trends, leading OEMs, and battery sizing across Indian states.",
+    "keyFindings": [
+      "Electric two-wheelers represent the largest volume segment in India's EV transition.",
+      "NMC chemistry dominates 2W packaging due to weight and volume constraints, while LFP is gaining interest.",
+      "Top 5 states account for over half of total 2W EV registrations in the demonstration dataset."
+    ],
+    "dataSources": ["VAHAN (Illustrative Demo Dataset)", "OEM Technical Disclosures"],
+    "isDemonstration": true,
+    "verificationStatus": "demonstration"
+  },
+  {
+    "id": "report-state-adoption",
+    "title": "State-Wise EV Adoption in India",
+    "publicationDate": "2025-02-01",
+    "category": "EV Adoption Research",
+    "summary": "Demonstration analysis comparing EV registration volumes across Maharashtra, Uttar Pradesh, Karnataka, Tamil Nadu, Delhi, and Gujarat.",
+    "keyFindings": [
+      "Maharashtra, Karnataka, and Tamil Nadu show strong 2W and 4W adoption.",
+      "Uttar Pradesh leads in electric three-wheeler (e-rickshaw/e-auto) volume.",
+      "State-level road tax waivers correlate with higher early adoption."
+    ],
+    "dataSources": ["VAHAN (Illustrative Demo Dataset)", "State EV Policies"],
+    "isDemonstration": true,
+    "verificationStatus": "demonstration"
+  },
+  {
+    "id": "report-charging-landscape",
+    "title": "India's EV Charging Infrastructure Landscape",
+    "publicationDate": "2025-02-01",
+    "category": "Charging Infrastructure Research",
+    "summary": "Demonstration study of public charging station distribution, connector standards (CCS2, Type 2, Bharat DC-001), and highway corridor coverage.",
+    "keyFindings": [
+      "CCS2 has emerged as the de-facto standard for passenger 4W DC fast charging in India.",
+      "Metropolitan clusters (Delhi-NCR, Mumbai-Pune, Bengaluru, Chennai) have the highest charger density.",
+      "Standardized real-time OCPP data sharing remains a key gap for consumer discovery."
+    ],
+    "dataSources": ["Bureau of Energy Efficiency (BEE)", "Demonstration Station Dataset"],
+    "isDemonstration": true,
+    "verificationStatus": "demonstration"
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "tata-motors",
+    "name": "Tata Motors",
+    "country": "India",
+    "categories": ["Electric Car"],
+    "headquartersIndia": "Mumbai, Maharashtra",
+    "website": "https://ev.tatamotors.com",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "mg-motor",
+    "name": "MG Motor India",
+    "country": "UK / China (JV in India)",
+    "categories": ["Electric Car"],
+    "headquartersIndia": "Gurugram, Haryana",
+    "website": "https://www.mgmotor.co.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "mahindra",
+    "name": "Mahindra",
+    "country": "India",
+    "categories": ["Electric Car"],
+    "headquartersIndia": "Mumbai, Maharashtra",
+    "website": "https://auto.mahindra.com",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "byd-india",
+    "name": "BYD India",
+    "country": "China",
+    "categories": ["Electric Car"],
+    "headquartersIndia": "Chennai, Tamil Nadu",
+    "website": "https://bydautoindia.com",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ola-electric",
+    "name": "Ola Electric",
+    "country": "India",
+    "categories": ["Electric Scooter"],
+    "headquartersIndia": "Bengaluru, Karnataka",
+    "website": "https://www.olaelectric.com",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ather-energy",
+    "name": "Ather Energy",
+    "country": "India",
+    "categories": ["Electric Scooter"],
+    "headquartersIndia": "Bengaluru, Karnataka",
+    "website": "https://www.atherenergy.com",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "tvs-motor",
+    "name": "TVS Motor",
+    "country": "India",
+    "categories": ["Electric Scooter"],
+    "headquartersIndia": "Chennai, Tamil Nadu",
+    "website": "https://www.tvsmotor.com",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "bajaj-auto",
+    "name": "Bajaj Auto",
+    "country": "India",
+    "categories": ["Electric Scooter"],
+    "headquartersIndia": "Pune, Maharashtra",
+    "website": "https://www.chetak.com",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ultraviolette",
+    "name": "Ultraviolette",
+    "country": "India",
+    "categories": ["Electric Motorcycle"],
+    "headquartersIndia": "Bengaluru, Karnataka",
+    "website": "https://www.ultraviolette.com",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "revolt-motors",
+    "name": "Revolt Motors",
+    "country": "India",
+    "categories": ["Electric Motorcycle"],
+    "headquartersIndia": "Gurugram, Haryana",
+    "website": "https://www.revoltmotors.com",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "tork-motors",
+    "name": "Tork Motors",
+    "country": "India",
+    "categories": ["Electric Motorcycle"],
+    "headquartersIndia": "Pune, Maharashtra",
+    "website": "https://www.torkmotors.com",
+    "verificationStatus": "verified"
+  }
+]
